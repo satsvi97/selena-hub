@@ -26,12 +26,5 @@
     "icon": "📖",
     "description": "Книга истории чата в Notion",
     "repo": "https://github.com/satsvi97/story-book"
-  },
-  {
-    "id": "music-motifs",
-    "name": "Music Motifs",
-    "icon": "🎵",
-    "description": "Музыкальные темы сцен",
-    "repo": ""
   }
 ]
