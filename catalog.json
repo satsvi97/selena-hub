@@ -1,0 +1,37 @@
+[
+  {
+    "id": "scene-panel",
+    "name": "Scene Panel",
+    "icon": "🌙",
+    "description": "Состояние сцены и тег [[scene: …]]",
+    "repo": "https://github.com/satsvi97/scene-panel"
+  },
+  {
+    "id": "magic-aura",
+    "name": "Magic Aura",
+    "icon": "✨",
+    "description": "Сцены, небо и частицы вокруг ответа",
+    "repo": "https://github.com/satsvi97/magic-aura"
+  },
+  {
+    "id": "lorebook-sync",
+    "name": "Lorebook Sync",
+    "icon": "🕯",
+    "description": "Синхронизация лорбуков с Notion",
+    "repo": "https://github.com/satsvi97/lorebook-sync"
+  },
+  {
+    "id": "story-book",
+    "name": "Story Book",
+    "icon": "📖",
+    "description": "Книга истории чата в Notion",
+    "repo": "https://github.com/satsvi97/story-book"
+  },
+  {
+    "id": "music-motifs",
+    "name": "Music Motifs",
+    "icon": "🎵",
+    "description": "Музыкальные темы сцен",
+    "repo": ""
+  }
+]
