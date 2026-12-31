@@ -38,7 +38,7 @@
     const MODAL_ID = 'selena_hub_modal';
     const PANEL_ID = 'selena_hub_panel';
     const GROUP_ID = 'selena_hub_group';
-    const HUB_VERSION = '0.3.2';
+    const HUB_VERSION = '0.3.3';
     const CLOSE_MS = 170;
 
     // Встроенная копия каталога: работает без сети и до первого fetch.
@@ -47,6 +47,7 @@
         { id: 'magic-aura', name: 'Magic Aura', icon: '✨', description: 'Сцены, небо и частицы вокруг ответа', repo: 'https://github.com/satsvi97/magic-aura' },
         { id: 'lorebook-sync', name: 'Lorebook Sync', icon: '🕯', description: 'Синхронизация лорбуков с Notion', repo: 'https://github.com/satsvi97/lorebook-sync' },
         { id: 'story-book', name: 'Story Book', icon: '📖', description: 'Книга истории чата в Notion', repo: 'https://github.com/satsvi97/story-book' },
+        { id: 'st-text-doctor', name: 'ST Text Doctor', icon: '🩺', description: 'Чистит техмусор и подсвечивает латиницу и иероглифы', repo: 'https://github.com/satsvi97/st-text-doctor' },
     ];
 
     const registry = new Map();

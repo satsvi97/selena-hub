@@ -26,5 +26,12 @@
     "icon": "📖",
     "description": "Книга истории чата в Notion",
     "repo": "https://github.com/satsvi97/story-book"
+  },
+  {
+    "id": "st-text-doctor",
+    "name": "ST Text Doctor",
+    "icon": "🩺",
+    "description": "Чистит техмусор и подсвечивает латиницу и иероглифы",
+    "repo": "https://github.com/satsvi97/st-text-doctor"
   }
 ]
